@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://dodai092.github.io/tips-and-toes-site/sitemap-index.xml

@@ -1,0 +1,1 @@
+var e=new Set,t=t=>!e.has(t),n=(t,n,r)=>{let i=new IntersectionObserver(([n])=>{n.isIntersecting&&(i.disconnect(),e.add(t),r())},{threshold:.6});i.observe(n)};export{n,t};
